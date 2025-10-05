@@ -1,0 +1,10 @@
+"lmchat"
+{
+    "title"        "LM-Chat"
+    "maps"         "^gm_"
+    "menusystem"   "1"
+    "workshopid"   ""
+    "author_name"  "S1L3R"
+    "author_email" "@example.com"
+    "author_url"   "https://yurei-profile.netlify.app"
+}
