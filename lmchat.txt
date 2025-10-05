@@ -5,6 +5,6 @@
     "menusystem"   "1"
     "workshopid"   ""
     "author_name"  "S1L3R"
-    "author_email" "@example.com"
+    "author_email" "NONE OF YOUR BEESWAX"
     "author_url"   "https://yurei-profile.netlify.app"
 }

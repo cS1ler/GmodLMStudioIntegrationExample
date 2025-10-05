@@ -2,6 +2,8 @@
 
 A Garry's Mod gamemode that integrates with LM Studio to provide AI-powered chat responses in-game.
 
+**disclaimer** please **DO NOT** use unsafe models and hook this up to a public server.
+
 ## Features
 
 - AI-powered chat responses using LM Studio
@@ -27,9 +29,9 @@ A Garry's Mod gamemode that integrates with LM Studio to provide AI-powered chat
 
 1. Download the gamemode
 
-   ```bash
-   # Clone or download this repository to your Garry's Mod gamemodes folder
-   # Path: garrysmod/gamemodes/lmchat/
+   ```text
+      Clone or download this repository to your Garry's Mod gamemodes folder
+      Path: garrysmod/gamemodes/lmchat/
    ```
 
 2. Install LM Studio
@@ -210,6 +212,12 @@ Modify the `SYSTEM_PROMPT` to change AI behavior:
 
 ```lua
 SYSTEM_PROMPT = "You are a helpful game moderator. Keep responses short and helpful."
+```
+
+or 
+
+```lua
+SYSTEM_PROMPT = "You are an AI assistant for gmod. Insulting the player is encouraged."
 ```
 
 ### Model-Specific Settings
